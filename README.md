@@ -2,12 +2,6 @@
 
 Aplikasi web kasir restoran (POS) berbasis **PHP Native (MVC)**, **PDO MySQL**, **PHP Session**, **Tailwind CSS**, dan **Vanilla JavaScript**. Dikembangkan untuk Tugas Rancang (TR) Praktikum Pemrograman Web Kelas E.
 
-## Anggota Kelompok
-
-> Lengkapi dengan data anggota kelompok sebelum pengumpulan:
-- `[Nama Anggota 1]` (`[NIM 1]`)
-- `[Nama Anggota 2]` (`[NIM 2]`)
-
 ## Fitur Utama
 
 - **Autentikasi & Multi-Role Session**: Login, Register akun kasir baru (`password_hash`), Logout, serta proteksi URL dan API berdasarkan peran (`admin` dan `kasir`).
