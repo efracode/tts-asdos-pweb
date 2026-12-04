@@ -1,5 +1,4 @@
 -- Migrasi tambahan untuk database kasirrestoran yang sudah ada:
--- Menambahkan kolom gambar pada tabel menu secara aman (idempoten di MySQL 8).
 
 USE kasirrestoran;
 

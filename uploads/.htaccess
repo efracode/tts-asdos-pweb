@@ -1,5 +1,4 @@
-# Cegah eksekusi skrip maupun listing direktori di dalam folder uploads
-Options -Indexes -ExecCGI
+# Cegah akses langsung ke file skrip di dalam folder uploads
 <FilesMatch "(?i)\.(php|phtml|php3|php4|php5|php7|php8|phps|phar|inc|cgi|pl|exe|sh|bat|svg|html|htm)$">
     <IfModule mod_authz_core.c>
         Require all denied
@@ -9,10 +8,3 @@ Options -Indexes -ExecCGI
         Deny from all
     </IfModule>
 </FilesMatch>
-
-<IfModule mod_php.c>
-    php_flag engine off
-</IfModule>
-<IfModule mod_php8.c>
-    php_flag engine off
-</IfModule>

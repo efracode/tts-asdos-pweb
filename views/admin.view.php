@@ -10,7 +10,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/icons.css?v=5">
     <link rel="stylesheet" href="assets/css/app.css?v=2">
-    <script src="assets/js/admin.js?v=5" defer></script>
+    <script src="assets/js/ui.js?v=1" defer></script>
+    <script src="assets/js/admin.js?v=7" defer></script>
 </head>
 <body class="bg-slate-100 text-slate-900 min-h-screen flex flex-col lg:flex-row">
     <a href="#main-content" class="skip-link">Lewati ke area kerja admin</a>
@@ -86,8 +87,8 @@
         <!-- Footer Profil Admin & Logout -->
         <div class="p-3 border-t border-slate-200 space-y-2 bg-slate-50">
             <div id="sidebarUserBox" class="flex items-center gap-2.5 px-2 py-1.5">
-                <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-900 text-xs font-extrabold text-white" aria-hidden="true">
-                    <?= htmlspecialchars(strtoupper(substr($user['nama'], 0, 1)), ENT_QUOTES, 'UTF-8') ?>
+                <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-200 text-slate-700" aria-hidden="true">
+                    <span class="app-icon text-xl" data-icon="user-circle"></span>
                 </div>
                 <div class="sidebar-label min-w-0">
                     <span class="block truncate text-xs font-bold text-slate-900"><?= htmlspecialchars($user['nama']) ?></span>

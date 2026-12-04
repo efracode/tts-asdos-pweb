@@ -62,11 +62,11 @@ INSERT INTO users (username, password, nama, role, is_active) VALUES
 INSERT INTO kategori (nama_kategori) VALUES ('Makanan'), ('Minuman'), ('Snack');
 
 INSERT INTO menu (id_kategori, nama_menu, harga, stok, gambar) VALUES
-(1, 'Nasi Goreng Spesial', 25000, 50, NULL),
-(1, 'Ayam Bakar Madu', 35000, 30, NULL),
-(1, 'Mie Goreng Jawa', 22000, 40, NULL),
-(2, 'Es Teh Manis', 5000, 100, NULL),
-(2, 'Es Jeruk', 7000, 80, NULL),
-(2, 'Kopi Hitam', 8000, 60, NULL),
-(3, 'Kentang Goreng', 15000, 45, NULL),
-(3, 'Pisang Goreng', 10000, 50, NULL);
+(1, 'Nasi Goreng Spesial', 25000, 50, 'uploads/menu/menu_01.jpg'),
+(1, 'Ayam Bakar Madu', 35000, 30, 'uploads/menu/menu_02.jpg'),
+(1, 'Mie Goreng Jawa', 22000, 40, 'uploads/menu/menu_03.jpg'),
+(2, 'Es Teh Manis', 5000, 100, 'uploads/menu/menu_04.jpg'),
+(2, 'Es Jeruk', 7000, 80, 'uploads/menu/menu_05.jpg'),
+(2, 'Kopi Hitam', 8000, 60, 'uploads/menu/menu_06.jpg'),
+(3, 'Kentang Goreng', 15000, 45, 'uploads/menu/menu_07.jpg'),
+(3, 'Pisang Goreng', 10000, 50, 'uploads/menu/menu_08.jpg');

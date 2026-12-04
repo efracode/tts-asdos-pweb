@@ -1,0 +1,33 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Environment & Logs
+.env
+.env.*
+*.log
+error_log
+
+# Dependencies & Archives
+node_modules/
+vendor/
+*.zip
+
+# Runtime uploaded menu images (pertahankan 8 foto bawaan dan file guard)
+uploads/menu/*
+!uploads/menu/index.html
+!uploads/menu/menu_01.jpg
+!uploads/menu/menu_02.jpg
+!uploads/menu/menu_03.jpg
+!uploads/menu/menu_04.jpg
+!uploads/menu/menu_05.jpg
+!uploads/menu/menu_06.jpg
+!uploads/menu/menu_07.jpg
+!uploads/menu/menu_08.jpg

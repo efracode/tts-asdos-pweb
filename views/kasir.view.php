@@ -10,7 +10,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/icons.css?v=5">
     <link rel="stylesheet" href="assets/css/app.css?v=2">
-    <script src="assets/js/kasir.js?v=3" defer></script>
+    <script src="assets/js/ui.js?v=1" defer></script>
+    <script src="assets/js/kasir.js?v=4" defer></script>
 </head>
 <body data-nama-kasir="<?= htmlspecialchars($user['nama'], ENT_QUOTES, 'UTF-8') ?>"
       class="bg-slate-100 text-slate-900 min-h-screen lg:h-screen lg:overflow-hidden flex flex-col">
@@ -43,8 +44,8 @@
                 </button>
 
                 <div class="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 min-h-[44px]">
-                    <div class="flex h-7 w-7 items-center justify-center rounded-md bg-emerald-700 text-xs font-extrabold text-white shrink-0" aria-hidden="true">
-                        <?= htmlspecialchars(strtoupper(substr($user['nama'], 0, 1)), ENT_QUOTES, 'UTF-8') ?>
+                    <div class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-200 text-slate-700 shrink-0" aria-hidden="true">
+                        <span class="app-icon text-lg" data-icon="user-circle"></span>
                     </div>
                     <div class="hidden md:block min-w-0 leading-tight">
                         <span class="block max-w-36 truncate text-xs font-bold text-slate-900"><?= htmlspecialchars($user['nama']) ?></span>
